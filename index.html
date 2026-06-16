@@ -38,8 +38,8 @@
 
     body {
       font-family: 'Montserrat', sans-serif;
-      background-color: var(--white);
-      color: var(--dark);
+      background-color: var(--black);
+      color: var(--white);
       line-height: 1.6;
       overflow-x: hidden;
     }
@@ -105,7 +105,7 @@
       letter-spacing: 0.12em;
       text-align: center;
       text-transform: uppercase;
-      color: var(--black);
+      color: var(--white);
       margin-bottom: 48px;
     }
 
@@ -505,7 +505,7 @@
        ============================================================ */
     #categories {
       padding: var(--section-padding);
-      background-color: var(--white);
+      background-color: var(--black);
     }
 
     .categories-grid {
@@ -568,7 +568,7 @@
        ============================================================ */
     #products {
       padding: var(--section-padding);
-      background-color: var(--light-gray);
+      background-color: #111111;
     }
 
     /* Filter buttons */
@@ -581,9 +581,9 @@
     }
 
     .filter-btn {
-      background: var(--white);
-      color: var(--dark);
-      border: 1.5px solid #ddd;
+      background: transparent;
+      color: #a0a0a0;
+      border: 1.5px solid #2d2d2d;
       padding: 8px 20px;
       font-size: 0.74rem;
       font-weight: 700;
@@ -594,14 +594,14 @@
     }
 
     .filter-btn:hover {
-      border-color: var(--accent);
-      color: var(--accent-dark);
+      border-color: var(--white);
+      color: var(--white);
     }
 
     .filter-btn.active {
-      background-color: var(--accent);
+      background-color: var(--white);
       color: var(--black);
-      border-color: var(--accent);
+      border-color: var(--white);
     }
 
     /* Product grid */
@@ -615,7 +615,7 @@
 
     /* Product card */
     .product-card {
-      background: var(--white);
+      background: #181818;
       overflow: hidden;
       transition: transform var(--transition), box-shadow var(--transition);
       display: flex;
@@ -624,7 +624,7 @@
 
     .product-card:hover {
       transform: translateY(-4px);
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.13);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
     }
 
     .product-image-wrap {
@@ -657,14 +657,14 @@
       font-weight: 700;
       letter-spacing: 0.04em;
       text-transform: uppercase;
-      color: var(--dark);
+      color: var(--white);
       line-height: 1.35;
     }
 
     .product-price {
       font-size: 1rem;
       font-weight: 800;
-      color: var(--black);
+      color: var(--white);
       letter-spacing: 0.02em;
     }
 
@@ -679,9 +679,9 @@
     .size-btn {
       width: 36px;
       height: 36px;
-      border: 1.5px solid #ddd;
-      background: var(--white);
-      color: var(--dark);
+      border: 1.5px solid #2d2d2d;
+      background: transparent;
+      color: #a0a0a0;
       font-size: 0.7rem;
       font-weight: 700;
       cursor: pointer;
@@ -692,14 +692,14 @@
     }
 
     .size-btn:hover {
-      border-color: var(--accent);
-      color: var(--accent-dark);
+      border-color: var(--white);
+      color: var(--white);
     }
 
     .size-btn.selected {
-      background-color: var(--black);
-      color: var(--white);
-      border-color: var(--black);
+      background-color: var(--white);
+      color: var(--black);
+      border-color: var(--white);
     }
 
     /* Add to cart button */
@@ -743,7 +743,7 @@
        ============================================================ */
     #lookbook {
       padding: var(--section-padding);
-      background-color: var(--white);
+      background-color: var(--black);
     }
 
     .lookbook-grid {
@@ -1057,7 +1057,8 @@
     }
 
     #checkout-modal {
-      background: var(--white);
+      background: #1a1a1a;
+      color: var(--white);
       width: 100%;
       max-width: 500px;
       max-height: 90vh;
@@ -1067,6 +1068,7 @@
       transform: scale(0.95);
       opacity: 0;
       transition: transform 0.3s ease, opacity 0.3s ease;
+      border: 1px solid var(--charcoal);
     }
 
     #checkout-modal-overlay.open #checkout-modal {
@@ -1088,7 +1090,7 @@
     }
 
     .modal-close-btn:hover {
-      color: var(--dark);
+      color: var(--white);
     }
 
     .modal-title {
@@ -1096,7 +1098,7 @@
       font-weight: 900;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: var(--black);
+      color: var(--white);
       margin-bottom: 28px;
     }
 
@@ -1118,15 +1120,16 @@
       font-weight: 700;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: var(--dark);
+      color: #a0a0a0;
     }
 
     .form-group input {
       padding: 12px 14px;
-      border: 1.5px solid #ddd;
+      border: 1.5px solid var(--charcoal);
+      background: #111;
       font-size: 0.9rem;
       font-weight: 500;
-      color: var(--dark);
+      color: var(--white);
       outline: none;
       transition: border-color var(--transition);
     }
@@ -1160,7 +1163,7 @@
     .radio-option span {
       font-size: 0.88rem;
       font-weight: 600;
-      color: var(--dark);
+      color: var(--white);
     }
 
     /* Submit button */
@@ -1426,10 +1429,10 @@
       width: 6px;
     }
     ::-webkit-scrollbar-track {
-      background: var(--light-gray);
+      background: #111;
     }
     ::-webkit-scrollbar-thumb {
-      background: var(--gray);
+      background: var(--charcoal);
     }
   </style>
 </head>
